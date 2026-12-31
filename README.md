@@ -3,6 +3,11 @@
 SpotifySongRec is a Python script that finds songs similar to a song that you like.
 It then makes a private Spotify playlist with those songs.
 
+> [!WARNING]
+> This project does not work with new or personal Spotify apps.
+> Spotify [restricted the Audio Features and Recommendations endpoints](https://developer.spotify.com/blog/2024-11-27-changes-to-the-web-api) in November 2024.
+> It also [removed the endpoint that the script uses to make a playlist](https://developer.spotify.com/documentation/web-api/references/changes/february-2026) in February 2026.
+
 ## How it works
 
 1. The script searches Spotify for your song.
