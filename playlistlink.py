@@ -1,13 +1,11 @@
 import spotipy
 from spotipy.oauth2 import SpotifyOAuth
 
-client_id = '4b3b03fe5f6c4b67b121fac734ca70d1'
-client_secret = '418f088659664e2390a6f1035fb322a9'
-redirect_uri = 'https://localhost:8888/callback'  # For example, 'http://localhost:8888/callback'
+redirect_uri = 'http://127.0.0.1:8888/callback'
 
 # Set up Spotipy OAuth
-sp = spotipy.Spotify(auth_manager=SpotifyOAuth(client_id=client_id, client_secret=client_secret,
-                                                redirect_uri=redirect_uri, scope='playlist-modify-private'))
+# Spotipy reads SPOTIPY_CLIENT_ID and SPOTIPY_CLIENT_SECRET from the environment
+sp = spotipy.Spotify(auth_manager=SpotifyOAuth(redirect_uri=redirect_uri, scope='playlist-modify-private'))
 
 def get_similar_songs(song_name):
     

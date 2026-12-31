@@ -39,10 +39,12 @@ It then makes a private Spotify playlist with those songs.
    ```
 
 3. In the settings of your Spotify app, add this redirect URI: `http://127.0.0.1:8888/callback`
-4. In `playlistlink.py`, set `client_id` and `client_secret` to the values of your app.
-5. In the same file, set `redirect_uri` to `http://127.0.0.1:8888/callback`. Spotify does not accept `localhost`.
+4. Set the client ID and the client secret of your app as environment variables:
 
-Do not commit your client secret.
+   ```bash
+   export SPOTIPY_CLIENT_ID="your-client-id"
+   export SPOTIPY_CLIENT_SECRET="your-client-secret"
+   ```
 
 ## Use
 
